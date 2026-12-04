@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Account recovery · Eternus</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #0d0a14;
+      color: #f5f1e8;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+      padding: 48px 38px;
+      text-align: center;
+      background: #15111e;
+      border: 1px solid #3a3043;
+      border-radius: 18px;
+    }
+
+    .logo {
+      width: 90px;
+      height: auto;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      margin: 0;
+      color: #d4af37;
+      font-size: 25px;
+      font-weight: 500;
+      letter-spacing: 6px;
+    }
+
+    .line {
+      width: 48px;
+      height: 1px;
+      margin: 24px auto 34px;
+      background: #d4af37;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-weight: 400;
+    }
+
+    p {
+      margin: 0;
+      color: #b9b1c0;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 15px 30px;
+      color: #17121d;
+      background: #d4af37;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .hint { margin-top: 16px; font-size: 14px; }
+
+    .hidden { display: none; }
+  </style>
+</head>
+
+<body>
+  <!--
+    «Abrir a Eternus» in the account recovery emails (Eternus app,
+    functions/src/index.ts recoveryOpenAppUrl): ?lang=en|pt|it only, never an
+    account, code or token.
+    - Android phone: opens the app (eternus://recovery), which shows the
+      recovery flow when signed out, or Settings › Recovery contact when
+      signed in. Without the app, the browser comes back here with app=missing.
+    - Computer or other phone: the action continues in the app.
+  -->
+  <main class="card">
+    <img
+      class="logo"
+      src="https://myeternusapp.com/assets/images/logo-eternus-gold.png"
+      alt="Eternus"
+    >
+
+    <p class="brand">ETERNUS</p>
+    <div class="line"></div>
+
+    <section id="android" class="hidden">
+      <h1 data-t="openingTitle"></h1>
+      <p data-t="openingText"></p>
+      <a id="open-app" class="button" data-t="openButton" href="#"></a>
+    </section>
+
+    <section id="missing" class="hidden">
+      <h1 data-t="missingTitle"></h1>
+      <p data-t="missingText"></p>
+    </section>
+
+    <section id="elsewhere" class="hidden">
+      <h1 data-t="elsewhereTitle"></h1>
+      <p data-t="elsewhereText"></p>
+      <p class="hint" data-t="elsewhereHint"></p>
+    </section>
+  </main>
+
+  <script>
+    const TEXTS = {
+      en: {
+        title: "Account recovery · Eternus",
+        openingTitle: "Opening the Eternus app…",
+        openingText: "Your account recovery continues in the app. If it does not open, tap the button below.",
+        openButton: "OPEN THE ETERNUS APP",
+        missingTitle: "The Eternus app is not installed",
+        missingText: "Your account recovery continues in the Eternus app. Install it, or open it on the phone where you use Eternus.",
+        elsewhereTitle: "This continues in the Eternus app",
+        elsewhereText: "Open the Eternus app on your Android phone to continue your account recovery.",
+        elsewhereHint: "If you cannot sign in, tap «Lost your authenticator?» on the code screen."
+      },
+      pt: {
+        title: "Recuperação da conta · Eternus",
+        openingTitle: "A abrir a app Eternus…",
+        openingText: "A recuperação da conta continua na app. Se não abrir, toque no botão abaixo.",
+        openButton: "ABRIR A APP ETERNUS",
+        missingTitle: "A app Eternus não está instalada",
+        missingText: "A recuperação da conta continua na app Eternus. Instale-a, ou abra-a no telemóvel onde usa a Eternus.",
+        elsewhereTitle: "Esta ação continua na app Eternus",
+        elsewhereText: "Abra a app Eternus no seu telemóvel Android para continuar a recuperação da conta.",
+        elsewhereHint: "Se não conseguir iniciar sessão, toque em «Perdeu o autenticador?» no ecrã do código."
+      },
+      it: {
+        title: "Recupero dell'account · Eternus",
+        openingTitle: "Apertura dell'app Eternus…",
+        openingText: "Il recupero dell'account continua nell'app. Se non si apre, tocca il pulsante qui sotto.",
+        openButton: "APRI L'APP ETERNUS",
+        missingTitle: "L'app Eternus non è installata",
+        missingText: "Il recupero dell'account continua nell'app Eternus. Installala, oppure aprila sul telefono dove usi Eternus.",
+        elsewhereTitle: "Questa azione continua nell'app Eternus",
+        elsewhereText: "Apri l'app Eternus sul tuo telefono Android per continuare il recupero dell'account.",
+        elsewhereHint: "Se non riesci ad accedere, tocca «Hai perso l'autenticatore?» nella schermata del codice."
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const asked = params.get("lang");
+    const browser = (navigator.language || "en").slice(0, 2).toLowerCase();
+    const lang = TEXTS[asked] ? asked : (TEXTS[browser] ? browser : "en");
+    const t = TEXTS[lang];
+
+    document.documentElement.lang = lang;
+    document.title = t.title;
+    document.querySelectorAll("[data-t]").forEach((el) => { el.textContent = t[el.dataset.t]; });
+
+    const show = (id) => document.getElementById(id).classList.remove("hidden");
+
+    if (params.get("app") === "missing") {
+      show("missing");
+    } else if (/Android/i.test(navigator.userAgent)) {
+      // Back here (app=missing) when the app is not installed: never a loop.
+      const fallback = "https://myeternusapp.com/recovery.html?lang=" + lang + "&app=missing";
+      const intent = "intent://recovery#Intent;scheme=eternus;package=com.eternus.app;"
+        + "S.browser_fallback_url=" + encodeURIComponent(fallback) + ";end";
+      document.getElementById("open-app").href = intent;
+      show("android");
+      window.location.href = intent;
+    } else {
+      show("elsewhere");
+    }
+  </script>
+</body>
+</html>
