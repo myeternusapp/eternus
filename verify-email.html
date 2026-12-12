@@ -77,6 +77,13 @@
       letter-spacing: 2px;
     }
 
+    .link {
+      display: block;
+      margin-top: 22px;
+      color: #b9b1c0;
+      font-size: 14px;
+    }
+
     .hidden { display: none; }
   </style>
 </head>
@@ -92,27 +99,41 @@
     <p class="brand">ETERNUS</p>
     <div class="line"></div>
 
+    <!--
+      The button in the verification email (Eternus app, functions
+      sendVerificationEmail) opens this page with Firebase's mode and oobCode.
+      The code is applied here, then:
+      - Android phone: back to the Eternus app (eternus://verified, which only
+        brings the app forward; the app checks the email itself). Without the
+        app, Chrome opens the Eternus Web instead (browser_fallback_url), and a
+        link to the Web stays on the page.
+      - Computer or other phone: CONTINUE opens the Eternus Web.
+      The intent carries nothing: no account, code or token.
+    -->
     <section id="loading">
-      <h1>Verifying your email…</h1>
-      <p>Please wait a moment.</p>
+      <h1 data-t="loadingTitle"></h1>
+      <p data-t="loadingText"></p>
     </section>
 
     <section id="success" class="hidden">
-      <h1>Your email has been verified</h1>
-      <p>You can now continue in Eternus.</p>
-      <a class="button" href="https://app.myeternusapp.com/">CONTINUE</a>
+      <h1 data-t="successTitle"></h1>
+      <p id="success-text"></p>
     </section>
 
     <section id="error" class="hidden">
-      <h1>We couldn't verify your email</h1>
-      <p id="error-message">The link may be invalid or may already have been used.</p>
+      <h1 data-t="errorTitle"></h1>
+      <p data-t="errorText"></p>
+    </section>
+
+    <section id="next" class="hidden">
+      <a id="continue" class="button" href="https://app.myeternusapp.com/"></a>
+      <a id="web" class="link hidden" data-t="webLink" href="https://app.myeternusapp.com/"></a>
     </section>
   </main>
 
   <script type="module">
     import { initializeApp } from
       "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
-
     import { getAuth, applyActionCode } from
       "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
 
@@ -126,15 +147,85 @@
       measurementId: "G-Y6L1HC0RLK"
     };
 
+    const TEXTS = {
+      en: {
+        title: "Email verification · Eternus",
+        loadingTitle: "Verifying your email…",
+        loadingText: "Please wait a moment.",
+        successTitle: "Your email has been verified",
+        successApp: "You can now continue in the Eternus app.",
+        successWeb: "You can now continue in Eternus.",
+        errorTitle: "We couldn't verify your email",
+        errorText: "The link may be invalid or may already have been used.",
+        openButton: "OPEN THE ETERNUS APP",
+        continueButton: "CONTINUE",
+        webLink: "Continue on the web instead"
+      },
+      pt: {
+        title: "Verificação do e-mail · Eternus",
+        loadingTitle: "A verificar o seu e-mail…",
+        loadingText: "Aguarde um momento.",
+        successTitle: "O seu e-mail foi verificado",
+        successApp: "Já pode continuar na app Eternus.",
+        successWeb: "Já pode continuar na Eternus.",
+        errorTitle: "Não foi possível verificar o seu e-mail",
+        errorText: "O link pode ser inválido ou já ter sido usado.",
+        openButton: "ABRIR A APP ETERNUS",
+        continueButton: "CONTINUAR",
+        webLink: "Continuar na Web"
+      },
+      it: {
+        title: "Verifica dell'email · Eternus",
+        loadingTitle: "Verifica dell'email in corso…",
+        loadingText: "Attendi un momento.",
+        successTitle: "La tua email è stata verificata",
+        successApp: "Ora puoi continuare nell'app Eternus.",
+        successWeb: "Ora puoi continuare su Eternus.",
+        errorTitle: "Non è stato possibile verificare la tua email",
+        errorText: "Il link potrebbe non essere valido o essere già stato usato.",
+        openButton: "APRI L'APP ETERNUS",
+        continueButton: "CONTINUA",
+        webLink: "Continua sul web"
+      }
+    };
+
+    const WEB = "https://app.myeternusapp.com/";
+    const browser = (navigator.language || "en").slice(0, 2).toLowerCase();
+    const lang = TEXTS[browser] ? browser : "en";
+    const t = TEXTS[lang];
+    const android = /Android/i.test(navigator.userAgent);
+
+    document.documentElement.lang = lang;
+    document.title = t.title;
+    document.querySelectorAll("[data-t]").forEach((el) => { el.textContent = t[el.dataset.t]; });
+
     const loading = document.getElementById("loading");
     const success = document.getElementById("success");
     const error = document.getElementById("error");
+    const next = document.getElementById("next");
+    const button = document.getElementById("continue");
+    const web = document.getElementById("web");
 
+    // Android: the app (the Web if it is not installed); elsewhere: the Web.
+    const intent = "intent://verified#Intent;scheme=eternus;package=com.eternus.app;"
+      + "S.browser_fallback_url=" + encodeURIComponent(WEB) + ";end";
+
+    // Also after an error: a link already used (the email is then verified)
+    // still leads back to the app, which checks the email itself.
     const show = (element) => {
       loading.classList.add("hidden");
       success.classList.add("hidden");
       error.classList.add("hidden");
       element.classList.remove("hidden");
+      next.classList.remove("hidden");
+      if (android) {
+        button.textContent = t.openButton;
+        button.href = intent;
+        web.classList.remove("hidden");
+      } else {
+        button.textContent = t.continueButton;
+        button.href = WEB;
+      }
     };
 
     const params = new URLSearchParams(window.location.search);
@@ -143,16 +234,17 @@
 
     try {
       const supportedModes = ["verifyEmail", "verifyAndChangeEmail"];
-
       if (!supportedModes.includes(mode) || !actionCode) {
         throw new Error("Invalid verification link.");
       }
-
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
-
       await applyActionCode(auth, actionCode);
+      document.getElementById("success-text").textContent = android ? t.successApp : t.successWeb;
       show(success);
+      // Straight back to the app once verified; the button stays if the
+      // browser does not follow (no tap since the page opened).
+      if (android) window.location.href = intent;
     } catch (err) {
       console.error(err);
       show(error);
