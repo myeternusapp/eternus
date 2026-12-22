@@ -36,3 +36,7 @@ jobs:
 
       - name: Localization tests
         run: node --test _i18n/test/i18n.test.mjs
+
+      # The public report page: its rules, messages and translations (no network).
+      - name: Report page tests
+        run: node --test _tests/report.test.mjs
