@@ -88,6 +88,10 @@
     {
       "file": "report.html",
       "path": "/report.html"
+    },
+    {
+      "file": "child-safety.html",
+      "path": "/child-safety.html"
     }
   ],
   "publish": {
@@ -100,7 +104,8 @@
       "delete-account.html",
       "privacy-policy.html",
       "terms.html",
-      "report.html"
+      "report.html",
+      "child-safety.html"
     ],
     "it": [
       "index.html",
@@ -111,7 +116,8 @@
       "delete-account.html",
       "privacy-policy.html",
       "terms.html",
-      "report.html"
+      "report.html",
+      "child-safety.html"
     ]
   },
   "sameAsSource": [
