@@ -84,6 +84,14 @@
     {
       "file": "terms.html",
       "path": "/terms.html"
+    },
+    {
+      "file": "report.html",
+      "path": "/report.html"
+    },
+    {
+      "file": "child-safety.html",
+      "path": "/child-safety.html"
     }
   ],
   "publish": {
@@ -95,7 +103,9 @@
       "archive/2026/index.html",
       "delete-account.html",
       "privacy-policy.html",
-      "terms.html"
+      "terms.html",
+      "report.html",
+      "child-safety.html"
     ],
     "it": [
       "index.html",
@@ -105,7 +115,9 @@
       "archive/2026/index.html",
       "delete-account.html",
       "privacy-policy.html",
-      "terms.html"
+      "terms.html",
+      "report.html",
+      "child-safety.html"
     ]
   },
   "sameAsSource": [
@@ -129,18 +141,30 @@
     "🧍<br>Sérgio",
     "Account",
     "6. Messenger",
-    "7. Talk to Eternus",
-    "14. Ask Eternus",
-    "15. Website",
+    "8. Talk to Eternus",
+    "15. Ask Eternus",
+    "16. Website",
     "Messenger",
     "Website",
-    "6. Talk to Eternus",
+    "10. Talk to Eternus",
     "Guardians",
     "Memorials",
     "António Ferreira",
     "Voice Cloning",
     "Future Messages",
     "Current Moment",
-    "Eternus Web"
+    "Eternus Web",
+    "Portugal",
+    "Malta",
+    "Liechtenstein",
+    "Canada",
+    "India",
+    "Austria",
+    "Argentina",
+    "Australia",
+    "Bulgaria",
+    "Estonia",
+    "Romania",
+    "Slovenia"
   ]
 }
