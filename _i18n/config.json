@@ -84,6 +84,14 @@
     {
       "file": "terms.html",
       "path": "/terms.html"
+    },
+    {
+      "file": "report.html",
+      "path": "/report.html"
+    },
+    {
+      "file": "child-safety.html",
+      "path": "/child-safety.html"
     }
   ],
   "publish": {
@@ -95,7 +103,9 @@
       "archive/2026/index.html",
       "delete-account.html",
       "privacy-policy.html",
-      "terms.html"
+      "terms.html",
+      "report.html",
+      "child-safety.html"
     ],
     "it": [
       "index.html",
@@ -105,7 +115,9 @@
       "archive/2026/index.html",
       "delete-account.html",
       "privacy-policy.html",
-      "terms.html"
+      "terms.html",
+      "report.html",
+      "child-safety.html"
     ]
   },
   "sameAsSource": [
@@ -141,6 +153,18 @@
     "Voice Cloning",
     "Future Messages",
     "Current Moment",
-    "Eternus Web"
+    "Eternus Web",
+    "Portugal",
+    "Malta",
+    "Liechtenstein",
+    "Canada",
+    "India",
+    "Austria",
+    "Argentina",
+    "Australia",
+    "Bulgaria",
+    "Estonia",
+    "Romania",
+    "Slovenia"
   ]
 }
