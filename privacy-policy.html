@@ -1,9 +1,4 @@
 <!DOCTYPE html>
-<!--
-  INTERNAL NOTE (not shown to visitors). Prepared from the Eternus legal pack v3.
-  Elements with data-pending mark unresolved legal, operational or deployment items.
-  The website build refuses to publish while any of them remain (see _i18n/README.md).
--->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -857,18 +852,6 @@
       .nav-auth, nav.nav-scrolled .nav-auth { transition: none; }
     }
 
-    /* Pending legal fields (working files only): the build refuses to publish any page that
-       still contains data-pending. See _i18n/README.md, "Pending legal fields". */
-    .legal-pending {
-      color: #f2c27a; background: rgba(232,160,60,0.12);
-      border: 1px dashed rgba(232,160,60,0.75); border-radius: 4px; padding: 0 4px;
-      box-decoration-break: clone; -webkit-box-decoration-break: clone;
-    }
-    .legal-pending-note, .legal-section p.legal-pending-note {
-      color: #f2c27a; background: rgba(232,160,60,0.08);
-      border-left: 3px solid rgba(232,160,60,0.85); border-radius: 4px;
-      padding: 12px 16px; margin: 0 0 18px; font-size: 0.84rem; line-height: 1.7;
-    }
     .legal-gates { margin-bottom: 28px; }
     .legal-list.legal-steps { counter-reset: legal-step; }
     .legal-list.legal-steps li { padding-left: 26px; }
@@ -1188,7 +1171,7 @@
     <p class="legal-eyebrow">Legal</p>
     <h1 class="legal-title">Privacy, by design.</h1>
     <p class="legal-intro">This policy explains what personal data Eternus processes, why, where it is stored, how long it is kept and how you can use your rights.</p>
-    <span class="legal-updated">Last updated: 14 November 2026</span>
+    <span class="legal-updated">Last updated: 24 November 2026</span>
   </section>
 
   <!-- BODY -->
@@ -1207,16 +1190,17 @@
           <li><a href="#others">4. People who don't use Eternus</a></li>
           <li><a href="#usage">5. Why we use it</a></li>
           <li><a href="#messenger">6. Messenger</a></li>
-          <li><a href="#talk">7. Talk to Eternus</a></li>
-          <li><a href="#providers">8. Who processes data for us</a></li>
-          <li><a href="#transfers">9. Where your data is stored</a></li>
-          <li><a href="#retention">10. How long we keep data</a></li>
-          <li><a href="#deletion">11. Deleting your account</a></li>
-          <li><a href="#rights">12. Your rights</a></li>
-          <li><a href="#children">13. Age</a></li>
-          <li><a href="#ask-eternus">14. Ask Eternus</a></li>
-          <li><a href="#cookies">15. Website</a></li>
-          <li><a href="#changes">16. Changes to this policy</a></li>
+          <li><a href="#guardians">7. Guardians, preservation and account recovery</a></li>
+          <li><a href="#talk">8. Talk to Eternus</a></li>
+          <li><a href="#providers">9. Who processes data for us</a></li>
+          <li><a href="#transfers">10. Where your data is stored</a></li>
+          <li><a href="#retention">11. How long we keep data</a></li>
+          <li><a href="#deletion">12. Deleting your account</a></li>
+          <li><a href="#rights">13. Your rights</a></li>
+          <li><a href="#children">14. Age</a></li>
+          <li><a href="#ask-eternus">15. Ask Eternus</a></li>
+          <li><a href="#cookies">16. Website</a></li>
+          <li><a href="#changes">17. Changes to this policy</a></li>
         </ol>
       </div>
       <div class="legal-jump-progress" aria-hidden="true"><span></span></div>
@@ -1234,16 +1218,17 @@
           <li><a href="#others">4. People who don't use Eternus</a></li>
           <li><a href="#usage">5. Why we use it</a></li>
           <li><a href="#messenger">6. Messenger</a></li>
-          <li><a href="#talk">7. Talk to Eternus</a></li>
-          <li><a href="#providers">8. Who processes data for us</a></li>
-          <li><a href="#transfers">9. Where your data is stored</a></li>
-          <li><a href="#retention">10. How long we keep data</a></li>
-          <li><a href="#deletion">11. Deleting your account</a></li>
-          <li><a href="#rights">12. Your rights</a></li>
-          <li><a href="#children">13. Age</a></li>
-          <li><a href="#ask-eternus">14. Ask Eternus</a></li>
-          <li><a href="#cookies">15. Website</a></li>
-          <li><a href="#changes">16. Changes to this policy</a></li>
+          <li><a href="#guardians">7. Guardians, preservation and account recovery</a></li>
+          <li><a href="#talk">8. Talk to Eternus</a></li>
+          <li><a href="#providers">9. Who processes data for us</a></li>
+          <li><a href="#transfers">10. Where your data is stored</a></li>
+          <li><a href="#retention">11. How long we keep data</a></li>
+          <li><a href="#deletion">12. Deleting your account</a></li>
+          <li><a href="#rights">13. Your rights</a></li>
+          <li><a href="#children">14. Age</a></li>
+          <li><a href="#ask-eternus">15. Ask Eternus</a></li>
+          <li><a href="#cookies">16. Website</a></li>
+          <li><a href="#changes">17. Changes to this policy</a></li>
         </ol>
       </nav>
 
@@ -1277,12 +1262,17 @@
             <a class="legal-anchor" href="#information" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
           <ul class="legal-list">
-            <li><strong>Account:</strong> your name, email address and sign-in details, and any profile details you add (for example date and place of birth, location, languages, a short bio, a photo).</li>
-            <li><strong>What you add:</strong> Moments (text, photos, video, audio, dates, places), who can see them, comments, hearts, Memorials and your My Tree connections.</li>
+            <li><strong>Account:</strong> your name, email address and sign-in details, and any profile details you add (for example date and place of birth, location, nationality, languages, a short bio, a message to future generations, a photo).</li>
+            <li><strong>Sign-in security:</strong> if you turn on two-factor authentication, your authenticator is registered with Firebase Authentication, and we keep your backup codes only in a one-way protected form that cannot be read back, with when they were created and used. If you turn on biometric unlock in the Android app, your fingerprint or face is checked by your device: we never receive biometric data.</li>
+            <li><strong>Terms of Use:</strong> when you accept them, the date and time, the version and the language in which they were shown to you.</li>
+            <li><strong>What you add:</strong> Moments (text, photos, video, audio, dates, places), who can see them, the people you tag in them, comments, hearts, Memorials and your My Tree connections; your Circle and Legacy settings, such as whether comments and shared memories are allowed and what Legacy access opens; shared memories you propose for someone else's Moments, or that others propose for yours (text and, where the owner allows it, photos, a video or a voice recording); and Future Messages, including Legacy Rituals, with their recipients and when they are to be delivered.</li>
             <li><strong>Translations:</strong> when you, or someone who can see one of your Moments, asks for a Moment to be translated: the translation of its title and text, the language it was written in and any corrections the author makes to it.</li>
             <li><strong>Messages</strong> you send and receive in Messenger.</li>
+            <li><strong>Guardians:</strong> the people you choose as Guardians, or who choose you, and the invitations, reports and answers linked to that role (section 07).</li>
+            <li><strong>Account recovery:</strong> the recovery contact you choose, with their email address, and any request to recover access to your account if you lose your authenticator, with the answers and checks linked to it (section 07).</li>
+            <li><strong>Notifications:</strong> if you use the Android app, a push notification token for each installation where you are signed in, with the app's language, so that notifications can be delivered to that device. A push notification has a fixed text, such as «You have a new message», and only the internal identifiers the app needs to open the right screen: no names, and no text of Moments, comments or messages. In Settings you choose which kinds of push notifications you receive; your choices are saved in your account and deleted with it. Account-safety notices cannot be turned off: these are the notices about a report of a passing and how it is handled (the suspension of the account, a review by Eternus support, the closing of the report or the preservation of the account) and about a request to recover a preserved account, whether they concern your own account or an account for which you are a Guardian; and the notices about recovering access to an account: an invitation to be someone's recovery contact and its answer, a request to help confirm a recovery, and alerts about a recovery of your own account. Reminders, recaps and «Memories from this day» are scheduled on your device. We also keep in your account a history of the notices shown in the Notifications section of the app: activity in your Circle (a Moment shared with you, comments and hearts on your Moments); changes to your Guardians; changes of Guardians of an account for which you are a Guardian or are proposed as one; My Tree proposals made to you and the answers to the ones you made; shared memories proposed to you and the answers to the ones you proposed; Future Messages delivered to you; and account-safety notices. Each entry holds only the type of notice, internal identifiers of what it refers to, its date and whether you have seen it. Messages are not included; they stay in Messenger. Entries are recorded even if you turn off push notifications, which only control the alerts on your phone.</li>
             <li><strong>Talk to Eternus:</strong> what you write or dictate, and the replies.</li>
-            <li><strong>Technical:</strong> an identifier for each installation with the device model (to show your active sessions), your settings and timestamps. If you translate Moments, a counter of the new translations your account asked for in the last minute, to prevent abuse and limit costs.</li>
+            <li><strong>Technical:</strong> for each session in which you are signed in: when it started and when it was last active, the platform, the app version, the device model or, on Eternus Web, your browser's description, and an identifier of the installation, so that you can see your active sessions and end them; we do not keep your IP address for this. Your settings and timestamps. If you ask to change your email address, the times of your recent requests, without any address, to limit abuse. If you translate Moments, a counter of the new translations your account asked for in the last minute, to prevent abuse and limit costs.</li>
           </ul>
           <p>We don't use advertising or analytics tools, and the app doesn't access your device's location.</p>
         </section>
@@ -1293,7 +1283,7 @@
             <h2 class="legal-heading">People who don't use Eternus</h2>
             <a class="legal-anchor" href="#others" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
-          <p>Your Moments and Memorials may mention or show other people, and an invitation includes the invited person's email address. Only share what you have the right to share. Anyone can ask us about information concerning them at <a href="mailto:support@myeternusapp.com">support@myeternusapp.com</a>.</p>
+          <p>Your Moments and Memorials may mention or show other people, and an invitation, including an invitation to be a Guardian, includes the invited person's email address. Only share what you have the right to share. Anyone can ask us about information concerning them at <a href="mailto:support@myeternusapp.com">support@myeternusapp.com</a>.</p>
           <ul class="legal-list">
             <li>Legal basis: the legitimate interest of our users in keeping and sharing their memories with the people they choose, and ours in providing that service — Art. 6(1)(f) GDPR.</li>
             <li>Share responsibly: add information, photos or recordings of other people only if you have the right to, and only for people who should see them.</li>
@@ -1301,6 +1291,7 @@
             <li>Children: share photos of or information about a child only with the agreement of a parent or guardian. Requests about children are handled as a priority: we aim to reply for the first time within 7 days.</li>
             <li>People who have died: national law may give relatives or others specific rights over information about them.</li>
             <li>Requests: anyone who is mentioned, shown or invited can ask us to access, correct or remove information about them, or object, at support@myeternusapp.com, without sending identity documents. We assess each request and may ask the person who added the information to change or remove it.</li>
+            <li>Blocking (Settings → Privacy → Blocked people): you can block someone by their account or by their email address. A block is one-way: the person you block loses access to your profile and to what you share with them, while you keep the access they had already given you, unless they block you too. Messages, tags and invitations are refused in both directions, and the person is not told. If you block someone by their email address, we keep that address to apply the block, including to an account created with it later; it is never shown to the person you blocked. If the block suspends an existing relationship, we keep a copy of your name and profile photo as they were at that moment: it is all the person you blocked can still see of you, apart from any comment or reaction you choose to leave on what they share with you. If you unblock someone, the access you had given them comes back only if the relationship still exists and your sharing settings still allow it. You can remove a block at any time; the data linked to it, including that copy, is then deleted, unless we have another legitimate reason to keep it. The copy is also deleted if the relationship is removed or either account is deleted, and the copy of your photo if you remove your profile photo. Data linked to a block may remain in backups made before its deletion until they are erased, no later than 35 days after the deletion (section 11). Legal basis: your legitimate interest in choosing who can reach you on Eternus and, for the copy of your name and photo, the interest of the person you blocked in still knowing who the suspended relationship is with — Art. 6(1)(f) GDPR.</li>
           </ul>
         </section>
 
@@ -1311,10 +1302,10 @@
             <a class="legal-anchor" href="#usage" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
           <ul class="legal-list">
-            <li>To provide Eternus: your account, your Moments, sharing with the people you choose, invitations, My Tree, Messenger and service emails. Legal basis: performance of our contract with you (the Terms of Use) — Art. 6(1)(b) GDPR.</li>
-            <li>To keep Eternus safe and working: security, preventing abuse, server logs, backups and records of account deletions. Legal basis: our legitimate interest in keeping Eternus and its users secure, recovering from failures and making sure deleted accounts stay deleted — Art. 6(1)(f) GDPR. We keep only what these purposes need, for the periods in section 10, and you can object (section 12).</li>
-            <li>To keep the messages, comments and hearts you left for other people after you delete your account, as part of their memories and without your name. Legal basis: the legitimate interest of the people you wrote to, or whose Moments you commented on, in keeping their conversations and memories complete — Art. 6(1)(f) GDPR. Your name is removed and you are told about this before you delete your account. You can object at support@myeternusapp.com (section 12); we assess each objection against the interests of those people.</li>
-            <li>To translate a Moment when someone asks: when someone who can see a Moment taps Translate, its title and text are translated into their language, and the translation is kept so that it does not have to be made again. Nothing is translated unless someone who can see the Moment asks for it. Legal basis: for the person who asks, including an author translating their own Moment, performance of our contract with them (the Terms of Use) — Art. 6(1)(b) GDPR. For the author of a Moment that someone they shared it with asks to translate, our legitimate interest, and that of the author and of the people they chose, in letting those people read the Moment in their own language — Art. 6(1)(f) GDPR. The text is only translated for people who can already see the Moment, in the European Union, and Google does not use it to train its models. You can object at support@myeternusapp.com (section 12); we assess each objection.</li>
+            <li>To provide Eternus: your account, your Moments, sharing with the people you choose, shared memories, invitations, My Tree, Messenger, Future Messages, Guardians, account recovery, notifications and service emails. Legal basis: performance of our contract with you (the Terms of Use) — Art. 6(1)(b) GDPR.</li>
+            <li>To keep Eternus safe and working: security, including two-factor authentication, sessions and the checks made before an account is recovered, preventing abuse, server logs, backups and records of account deletions. Legal basis: our legitimate interest in keeping Eternus and its users secure, recovering from failures and making sure deleted accounts stay deleted — Art. 6(1)(f) GDPR. We keep only what these purposes need, for the periods in section 11, and you can object (section 13).</li>
+            <li>To keep the messages, comments and hearts you left for other people after you delete your account, as part of their memories and without your name. Legal basis: the legitimate interest of the people you wrote to, or whose Moments you commented on, in keeping their conversations and memories complete — Art. 6(1)(f) GDPR. Your name is removed and you are told about this before you delete your account. You can object at support@myeternusapp.com (section 13); we assess each objection against the interests of those people.</li>
+            <li>To translate a Moment when someone asks: when someone who can see a Moment taps Translate, its title and text are translated into their language, and the translation is kept so that it does not have to be made again. Nothing is translated unless someone who can see the Moment asks for it. Legal basis: for the person who asks, including an author translating their own Moment, performance of our contract with them (the Terms of Use) — Art. 6(1)(b) GDPR. For the author of a Moment that someone they shared it with asks to translate, our legitimate interest, and that of the author and of the people they chose, in letting those people read the Moment in their own language — Art. 6(1)(f) GDPR. The text is only translated for people who can already see the Moment, in the European Union, and Google does not use it to train its models. You can object at support@myeternusapp.com (section 13); we assess each objection.</li>
             <li>To answer your requests about your data. Legal basis: to comply with our obligations under data protection law — Art. 6(1)(c) GDPR.</li>
           </ul>
           <p>We don't use your data for advertising or marketing.</p>
@@ -1326,12 +1317,34 @@
             <h2 class="legal-heading">Messenger</h2>
             <a class="legal-anchor" href="#messenger" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
-          <p>Messenger works between people who share Circle or Legacy access. Each message is stored in your conversation and in the other person's. You can delete a message for yourself at any time; the sender can delete it for both people within 24 hours of sending. After that, a short record remains (who sent it and when), without the text. Blocking stops new messages in both directions.</p>
+          <p>Messenger works between people who share Circle or Legacy access, and between the people with Legacy access to an account and that account's Guardians (section 07). Each message is stored in your conversation and in the other person's. You can delete a message for yourself at any time; the sender can delete it for both people within 24 hours of sending. After that, a short record remains (who sent it and when), without the text. Blocking stops new messages in both directions.</p>
+        </section>
+
+        <section class="legal-section" id="guardians">
+          <div class="legal-section-head">
+            <span class="legal-num">07</span>
+            <h2 class="legal-heading">Guardians, preservation and account recovery</h2>
+            <a class="legal-anchor" href="#guardians" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
+          </div>
+          <p>Guardians are up to three people an account holder chooses to help confirm a report of their passing, so that the account can be preserved. Guardians are not the account holder's legal representatives or heirs. This section covers the personal data involved.</p>
+          <ul class="legal-list">
+            <li><strong>What we process:</strong> the invited Guardian's email address and the account holder's optional message; whether each Guardian accepted, declined, stepped down or was replaced; a report of a passing (who made it and when), each Guardian's answer and when it was given, and why a case needs review; relatives proposed for My Tree and their answers; issues Guardians raise with Eternus support, and notices that could not be delivered; when a report is shown to be wrong, a record of that closure, to limit repeated reports; a request by the account holder to recover a preserved account, with the type of identity check and of proof of life used, any objection and its outcome; and Eternus support's decisions, with who made them, when, the reason, the result and, when the decision relies on evidence, a summary of the evidence checked.</li>
+            <li><strong>Why:</strong> to provide Guardians as part of Eternus: invitations, reports and confirmations, the suspension and preservation of an account, changes of Guardians, My Tree proposals, Messenger contact and the related emails and notifications. Legal basis: performance of our contract with the account holder and with each Guardian (the Terms of Use) — Art. 6(1)(b) GDPR. Support reviews, recovery checks, the limits on repeated reports and their records: our legitimate interest, and that of account holders, in protecting accounts from mistaken or abusive reports and from unauthorised recovery, and in being able to show how each decision was made — Art. 6(1)(f) GDPR.</li>
+            <li><strong>Who can see it:</strong> once a Guardian accepts, their name and profile photo are shown in My Tree to the people with Legacy access to the account, also during the account holder's lifetime, and Guardians see each other. Those people can write to the Guardians in Messenger (section 06). The account holder and the Guardians see the state of a report. Eternus support works on a case only when it needs review or the account holder asks for a recovery, with tools that show the case information, not the account's content. Being a Guardian does not, by itself, give access to Private, Circle or Legacy content.</li>
+            <li><strong>How a preservation is decided:</strong> an account is preserved automatically, by a daily check, in one of two cases: three Guardians have confirmed and no one has disagreed or answered that they are unsure; or Eternus support has verified an official record of the death, which replaces the Guardians' answers but not the other checks and takes effect no earlier than 14 days later; a new disagreement by a Guardian undoes that verification. In both cases at least 30 days must have passed since the report and since the account holder was told, and «I'm here» always prevails. Anything unclear is reviewed by a person at Eternus support. Support can close a report, release a hold so that the normal checks apply again, or record or revoke a verification; it can never report a passing, and it never preserves an account directly. While the account is suspended, the account holder can cancel the report with «I'm here»; after preservation, they can sign in and ask in the app for the account to be recovered, and a person at Eternus support reviews the request. Preservation is a state of the Eternus account: it is not a legal declaration of death and has no effect outside Eternus.</li>
+            <li><strong>How long we keep it:</strong> Guardian invitations, changes of Guardians, My Tree proposals and issues raised by Guardians are kept while the accounts involved exist, and deleted when one of those accounts is deleted, except a My Tree proposal that was already answered, which stays in the relative's My Tree without the proposer's identity (section 12). A report of a passing, including one cancelled with «I'm here», is kept while the account holder's account exists and deleted with it. A request to recover a preserved account is kept as it is while it is open; 90 days after it ends (refused, or the account restored and any review after it completed), it is reduced to its state and dates, and it is deleted with the account holder's account. The record of closed reports about an account is deleted with that account; the identifier of a deleted account that made a report is removed from it. Records of support decisions are kept while the process they concern is open, however long it lasts, and are deleted 12 months after it closes, unless a complaint or a legal obligation requires a record to be kept for longer. They are not deleted when an account is deleted: they keep who made each decision, when and the result, and lose the reason, the evidence summary and the reference to the account. Even so, it may remain possible to associate them with the account through internal references kept in support and security records, for as long as those records are kept. If a deleted account was a Guardian in another person's case, that case keeps an internal identifier that is not linked to any name, email or profile. Copies of Guardian emails follow the rule for service emails (section 11).</li>
+            <li><strong>Your rights:</strong> the rights in section 13 apply to account holders, Guardians and anyone invited or proposed. A person invited can decline, a Guardian can step down at any time while the account is active, and, while the account is active, the account holder can remove a Guardian at any time. Where we rely on our legitimate interest, you can object at support@myeternusapp.com.</li>
+            <li><strong>Account recovery:</strong> if you lose your authenticator and your backup codes, you can ask to recover your account in one of these ways: through the recovery contact you chose, who gives you a one-time code; through your Guardians or the people with Circle or Legacy access to your account, of whom one Guardian or two of those people must confirm the request; or through Eternus support, by a questionnaire sent by email and, only as a last resort, a video call. Once a request is confirmed there is a wait (24 hours with a recovery contact, 72 hours otherwise) during which you are told by email and in the app and can cancel it. Then your sessions end, two-factor authentication is turned off and you sign in with your password.</li>
+            <li><strong>What we process for it:</strong> your recovery contact, their email address and whether they accepted; each request, how it was made, its state and its dates; the one-time code, kept only in a one-way protected form; the answers of the Guardians and other people asked to confirm a request (how they know you, for how long, when you were last in touch and how you confirmed the request to them); your answers to a questionnaire sent by email; the result of each check by Eternus support; counters of recent requests, to limit repeated attempts; and a record of each step, with what happened, who took it and when. Your password is checked by Firebase Authentication and never stored by us.</li>
+            <li><strong>Who can see it:</strong> the people asked to help see only your name and profile photo, their own role and the state of the request, never your account's content, the other people asked or their answers. Eternus support sees a request only when it needs review. To compare your questionnaire answers, it sees when the account was created and when two-factor authentication was turned on, how many Moments it has, the dates of private Moments (never what they contain), the names of its devices and the location in its profile. In the video call, held with Google Meet and in English, a person at Eternus support compares your face with your profile and cover photos and asks you for a simple gesture made live. The call is not recorded, no screenshot is taken and no identity document is asked for. It is a check by a person: no biometric data is created. Only the date, who made the check, the result and the reason are recorded.</li>
+            <li><strong>Why:</strong> to give you back access to your account. Legal basis: performance of our contract with you (the Terms of Use) — Art. 6(1)(b) GDPR. Asking your contact, Guardians or other people to confirm, the checks, the waiting periods, the limits on repeated requests and their records: our legitimate interest, and that of account holders, in protecting accounts from being taken over and in being able to show how each decision was made — Art. 6(1)(f) GDPR.</li>
+            <li><strong>How long we keep it:</strong> a request that is not confirmed ends after 24 hours, and a confirmed request that is not completed ends after 7 days. A request in progress is never shortened. The one-time code is deleted once the request ends or the code expires. 90 days after a request ends, it is reduced to how it was made, its state and its dates. The answers of the people asked to help are deleted 30 days after the request ends, or earlier if that person's account is deleted. The record of each step is deleted 12 months after the step; if your account is deleted before then, only the type of each step and its time remain. The counters that limit repeated requests are deleted 30 days after the last attempt. Whatever is left is deleted with your account. Records of Eternus support's decisions follow the rule above, and questionnaire replies sent by email follow the rule for support messages (section 11).</li>
+          </ul>
         </section>
 
         <section class="legal-section" id="talk">
           <div class="legal-section-head">
-            <span class="legal-num">07</span>
+            <span class="legal-num">08</span>
             <h2 class="legal-heading">Talk to Eternus</h2>
             <a class="legal-anchor" href="#talk" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
@@ -1341,11 +1354,11 @@
 
         <section class="legal-section" id="providers">
           <div class="legal-section-head">
-            <span class="legal-num">08</span>
+            <span class="legal-num">09</span>
             <h2 class="legal-heading">Who processes data for us</h2>
             <a class="legal-anchor" href="#providers" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
-          <p>Google: Firebase and Google Cloud (sign-in, database, file storage, server functions, hosting, logs and backups), Google Workspace (sending service emails from hello@myeternusapp.com), Vertex AI and reCAPTCHA (Ask Eternus only), Cloud Translation (translations of Moments) and Google Maps Platform (place suggestions).</p>
+          <p>Google: Firebase and Google Cloud (sign-in, database, file storage, server functions, push notifications, hosting, logs and backups), Google Workspace (sending service emails from hello@myeternusapp.com, and Google Meet for the video call of an account recovery), Vertex AI and reCAPTCHA (Ask Eternus only), Cloud Translation (translations of Moments) and Google Maps Platform (place suggestions).</p>
           <p>When you type a place, for example in a Moment or in your profile, the text you type may be sent to Google Maps Platform to show suggestions.</p>
           <p>When you tap Translate on a Moment, its title and text are sent to Google Cloud Translation, which translates them in the European Union. Google holds the text only briefly in memory to translate it, does not use it to train or improve its translation models and claims no ownership of it. Translations are only made when someone asks for one; reading a translation that already exists does not send the text again.</p>
           <p>Before that, the language of a Moment is detected on your device, so that Translate is only offered when the Moment is in another language: in the Android app by Google ML Kit's on-device language identification, and on Eternus Web by your browser's own language detection, where the browser offers it and its language model is already on your device. Eternus does not send the text anywhere to detect its language. In the Android app, ML Kit may send Google technical information for diagnostics and usage analytics: device details (such as manufacturer, model and operating system version), the app's package name and version, performance and error information, the size of the input and output, and the languages it identified. Google states that it encrypts this information in transit and does not share it with third parties. The text itself is not among the information Google lists.</p>
@@ -1355,7 +1368,7 @@
 
         <section class="legal-section" id="transfers">
           <div class="legal-section-head">
-            <span class="legal-num">09</span>
+            <span class="legal-num">10</span>
             <h2 class="legal-heading">Where your data is stored</h2>
             <a class="legal-anchor" href="#transfers" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
@@ -1365,14 +1378,15 @@
             <li>Server functions: Google Cloud, United States and Belgium (European Union).</li>
             <li>Translations of Moments: made by Google Cloud Translation in the European Union and kept in the database (Google Cloud, Europe).</li>
             <li>Sign-in accounts: Google Firebase Authentication.</li>
-            <li>Database backups: Google Cloud Storage, European Union.</li>
+            <li>Database backups and earlier versions of the database: Google Cloud, European Union.</li>
+            <li>Backup copies of photos, audio, video and profile images, of sign-in account details and of the records of account deletions: Google Cloud Storage, United States, in storage kept separate from the main one.</li>
           </ul>
-          <p>When data is processed outside the European Economic Area: photos and other files, most server functions and sign-in accounts are processed in the United States; logs, hosting, our email service, place suggestions and the abuse checks of Ask Eternus run on Google’s global infrastructure and may also be processed outside the European Economic Area. For the services Google provides on our behalf (Firebase, Google Cloud and Google Workspace), transfers to Google LLC in the United States rely on the EU-U.S. Data Privacy Framework, under which Google LLC is certified and which the European Commission has recognised as ensuring adequate protection; where it does not apply, Google’s data processing terms use the European Commission’s Standard Contractual Clauses. For place suggestions (Google Maps APIs), Google acts as a separate controller under its Controller-Controller Data Protection Terms, which also rely on the Data Privacy Framework or, where it does not apply, Standard Contractual Clauses.</p>
+          <p>When data is processed outside the European Economic Area: photos and other files, most server functions, sign-in accounts and the backup copies kept in the United States are processed in the United States; logs, hosting, our email service, place suggestions and the abuse checks of Ask Eternus run on Google’s global infrastructure and may also be processed outside the European Economic Area. For the services Google provides on our behalf (Firebase, Google Cloud and Google Workspace), transfers to Google LLC in the United States rely on the EU-U.S. Data Privacy Framework, under which Google LLC is certified and which the European Commission has recognised as ensuring adequate protection; where it does not apply, Google’s data processing terms use the European Commission’s Standard Contractual Clauses. For place suggestions (Google Maps APIs), Google acts as a separate controller under its Controller-Controller Data Protection Terms, which also rely on the Data Privacy Framework or, where it does not apply, Standard Contractual Clauses.</p>
         </section>
 
         <section class="legal-section" id="retention">
           <div class="legal-section-head">
-            <span class="legal-num">10</span>
+            <span class="legal-num">11</span>
             <h2 class="legal-heading">How long we keep data</h2>
             <a class="legal-anchor" href="#retention" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
@@ -1380,62 +1394,74 @@
             <li>Your account and content: until you delete them or delete your account.</li>
             <li>Translations of a Moment: until the Moment or your account is deleted. When the title or text of a Moment changes, the translation of the old text is removed; corrections the author made are kept so that the author can review them.</li>
             <li>The counter of new translations: it holds only the number of translations asked for in the current minute and is overwritten with each new translation; it is deleted when your account is deleted.</li>
+            <li>Push notification tokens: until you sign out on that device, until Google reports that the token no longer works, or until your account is deleted.</li>
+            <li>The notifications history: each entry is kept for 90 days and then deleted automatically, usually within a day after that. It is also deleted when your account is deleted.</li>
             <li>Messages, comments and hearts you left for others: as long as those people keep them, without your name after you delete your account.</li>
-            <li>Deleted photos, audio and video can be recovered by us for up to 7 days, then they are erased.</li>
+            <li>Photos, audio, video and profile images that are deleted or replaced can be recovered by us from the main storage for up to 7 days. We also keep a daily copy of these files in separate storage; a file that is deleted or replaced in Eternus is erased from that copy automatically no later than 35 days after it was deleted or replaced.</li>
             <li>Server logs: 30 days. Google keeps administrative audit logs for 400 days.</li>
-            <li>Database backups: we make them by hand before changes to the service. We review each backup 30 days after it is made and delete it by hand once it is no longer needed. A deleted backup can still be recovered for up to 7 days, then it is erased.</li>
-            <li>Copies of the automatic service emails we send from hello@myeternusapp.com (invitations, email verification and email change confirmations, and account security notices such as a password change): our aim is to delete them within 90 days of sending. Password reset emails are sent directly by Firebase Authentication, and we do not keep a copy. Support correspondence is not covered here; see the next item.</li>
-            <li>A minimal record of each account deletion: kept for as long as it is needed to protect the deleted account, so that access to it cannot be restored. It contains only an internal identifier, whether the deletion was completed and, where available, the date of the request. It contains no name, email or profile.</li>
+            <li>Database backups: made automatically every day, each kept for 14 days, and every week, each kept for 33 days. Before important changes to the service we may also make a backup by hand. Every backup, including those made by hand, is erased automatically no later than 35 days after it is made.</li>
+            <li>Earlier versions in the database: the earlier version of data that is changed or deleted is kept for 7 days and then erased automatically. We only use it to recover from an error.</li>
+            <li>Copies of sign-in account details: every day we copy the details needed to restore sign-in accounts if they are lost: the internal identifier, the email address, whether it is verified, whether the account is disabled, the creation date, the sign-in method and whether two-factor authentication was turned on. Passwords and the codes, keys and phone numbers of two-factor authentication are never copied. Each copy is erased automatically no later than 35 days after it is made. If sign-in accounts ever had to be restored this way, a deleted account would never be restored, and an account whose email address may have changed would not be restored automatically. You would set a new password through a reset email. If two-factor authentication was turned on, the account would stay disabled until we confirm that it is you, and you would turn on two-factor authentication again.</li>
+            <li>Copies of the automatic service emails we send from hello@myeternusapp.com (invitations, Guardian notices, email verification and email change confirmations, and account security notices such as a password change): we delete them every month, so that no copy is kept for more than 90 days after it was sent. Password reset emails are sent directly by Firebase Authentication, and we do not keep a copy. Support correspondence is not covered here; see the next item.</li>
+            <li>Guardians and account recovery: see section 07.</li>
+            <li>Sessions: the record of a session is kept while it is active, so that you can see where you are signed in; an ended session is deleted 90 days after it ended. All are deleted with your account.</li>
+            <li>Backup codes: until you create new ones or delete your account.</li>
+            <li>Future Messages: until they are delivered or you delete them. Once delivered, a message, and each yearly message of a Legacy Ritual, stays in the account of the person who received it; you keep a record that it was delivered.</li>
+            <li>Shared memories: a proposal is deleted if its author withdraws it; its photos, video or recording are deleted when it is withdrawn, declined or approved. An approved proposal becomes one of the owner's Moments. A declined proposal is kept, without its files, so that its author can see the answer, until the author's or the owner's account is deleted.</li>
+            <li>The record of your acceptance of the Terms of Use and the times of your email-change requests: until your account is deleted.</li>
+            <li>Internal security notices: when Eternus support takes a step on a report of a passing, on a request to recover a preserved account or on a request to recover access to an account, an automatic internal email is sent from hello@myeternusapp.com to security@myeternusapp.com, an address that delivers to the same hello@myeternusapp.com account, where the message is kept. It contains the type of step, internal references to the request and to the account, the email address of the person at Eternus support who took it (or, for a recovery request, an indication that the account holder made it) and the time; it contains no reason, evidence or account content. These emails are not covered by the rule for service emails above: every three months we delete the notices whose case closed more than 12 months earlier, unless one is still needed for an open case, a complaint or a legal obligation.</li>
+            <li>A minimal record of each account deletion: kept for as long as it is needed to protect the deleted account, so that access to it cannot be restored and the deletion is applied again if a backup is ever restored. It contains only the internal identifier of the account, whether the deletion was completed, where available the date of the request, and technical markers that refuse any access to the deleted account. A copy with only the identifier and these dates is kept in separate storage (section 10). It contains no name, email or profile.</li>
             <li>Records of requests sent to us:
               <ul>
-                <li>Support messages sent to support@myeternusapp.com or hello@myeternusapp.com, and our replies, are kept in our email service (Google Workspace) while we need them to answer you and follow up on your request. We then delete them by hand, including from the email trash.</li>
+                <li>Support messages sent to support@myeternusapp.com or hello@myeternusapp.com, and our replies, are kept in our email service (Google Workspace) while we need them to answer you and follow up on your request, and while the matter they concern is still open, or for longer if a complaint or a legal obligation requires it. We then delete them by hand, including from the email trash: replies to the questionnaire of a request to recover access to an account, and the arranging of its video call, within two months after the request ends; other messages within six months after the matter is closed.</li>
                 <li>Requests about your personal data (for example to access, correct or delete it), and our replies, are kept while we need them to handle the request, to meet our legal obligations and to be able to show how we handled it.</li>
                 <li>For account deletion requests made by email, we keep a record of the request on the computer used to process it, including your email address and an internal account identifier, while they are needed to complete and check the deletion. We then remove that record by hand. A log of the steps taken, with no email address, name or account identifier, is kept to show how the request was handled.</li>
               </ul>
             </li>
           </ul>
-          <p>None of these deletions happens automatically unless stated: we delete backups, service emails and records by hand.</p>
+          <p>Unless stated otherwise, we make these deletions by hand: service emails and records. Backups, earlier versions in the database and the copies of files and of sign-in account details are erased automatically.</p>
         </section>
 
         <section class="legal-section" id="deletion">
           <div class="legal-section-head">
-            <span class="legal-num">11</span>
+            <span class="legal-num">12</span>
             <h2 class="legal-heading">Deleting your account</h2>
             <a class="legal-anchor" href="#deletion" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
-          <p>In the Android app: Settings → Account &amp; Security → Delete account. If you use Eternus Web, or can't use the app, you can ask us to delete your account by email: see <a href="delete-account.html">how to delete your account</a>.</p>
+          <p>In the Android app: Settings → Account &amp; Security → Delete account. On Eternus Web: My Profile → Account → Delete account. If you can't sign in, you can ask us to delete your account by email: see <a href="delete-account.html">how to delete your account</a>.</p>
           <ul class="legal-list">
-            <li><strong>Deleted:</strong> your profile, Moments, photos, audio and video, Talk to Eternus conversations, sessions, your copy of each conversation, Memorials you created, your access to other people's Eternus and theirs to yours, pending invitations and your sign-in account. Comments others left on your Moments are deleted with them.</li>
-            <li><strong>Kept with other people:</strong> messages you sent stay in the recipients' conversations, shown as sent by "Deleted account". Comments you left on other people's Moments stay without your name. Hearts you gave stay in the count, with no link to you.</li>
-            <li><strong>What remains technically:</strong> an internal identifier of your former account stays attached to messages kept by others and to blocks others set; it is not linked to your name, email or profile. We keep a minimal record that the account was deleted, to stop access from being restored.</li>
-            <li><strong>Backups:</strong> your data stays in backups made before the deletion until those backups are deleted (section 10). If we ever restore a backup, we apply completed deletions again before the data is used.</li>
+            <li><strong>Deleted:</strong> your profile, Moments, photos, audio and video, Talk to Eternus conversations, sessions, two-factor authentication and backup codes, your recovery contact, your account recovery requests and the answers you gave to help others, Future Messages not yet delivered, shared memories you proposed that were not approved, the tags you made of other people, push notification tokens, your notifications history, your copy of each conversation, Memorials you created, your access to other people's Eternus and theirs to yours, pending invitations and your sign-in account. Comments others left on your Moments are deleted with them.</li>
+            <li><strong>Kept with other people:</strong> messages you sent stay in the recipients' conversations, shown as sent by "Deleted account". Comments you left on other people's Moments stay without your name. Hearts you gave stay in the count, with no link to you. Shared memories you proposed that an owner approved stay as their Moments, without your name. Future Messages already delivered stay with the people who received them, shown as sent by a deleted account; those others had scheduled for you are cancelled.</li>
+            <li><strong>What remains technically:</strong> an internal identifier of your former account stays attached to messages kept by others and to blocks others set; it is not linked to your name, email or profile. We keep a minimal record that the account was deleted, to stop access from being restored. The record of each account recovery step keeps only its type and time. Notices already recorded in other people's notifications history, for example a report about your account that its Guardians were told about, may keep internal identifiers of your former account or of things linked to it until those entries reach the end of their retention period (section 11); they are not linked to your name, email or profile.</li>
+            <li><strong>Guardians:</strong> your Guardian invitations, the Guardian roles you held, changes of Guardians and issues raised that involve you, and My Tree proposals made to you are deleted. If you were a Guardian of someone whose account is suspended after a report, or preserved, a minimal technical record of a vacant place may remain in their account, without your identity, so that their other Guardians can choose someone to take your place. A My Tree link you proposed as a Guardian, and that the relative accepted or declined, stays without your identity. Your own report case, if there is one, is deleted; support records about it are kept only in the reduced form described in section 07. An account that is suspended after a report, or preserved, can't be deleted from the app.</li>
+            <li><strong>Backups:</strong> your data stays in the backups, earlier versions of the database and copies of files and of sign-in account details made before the deletion until they are erased, no later than 35 days after the deletion (section 11). If we ever restore any of them, we first apply completed account deletions again, using deletion records kept outside the restored copy, so that a deleted account and its data are not brought back.</li>
           </ul>
         </section>
 
         <section class="legal-section" id="rights">
           <div class="legal-section-head">
-            <span class="legal-num">12</span>
+            <span class="legal-num">13</span>
             <h2 class="legal-heading">Your rights</h2>
             <a class="legal-anchor" href="#rights" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
           <p>You can ask to see, correct, delete or receive a copy of your data, to restrict or object to its use, and you can withdraw any consent.</p>
-          <p>In the app you can download a copy of your profile, the text of your Moments and your settings. Original photos, audio and video are not included yet.</p>
+          <p>In the app (Settings → Account &amp; Security → Export your data) you can download a copy of your data as a ZIP file: your profile and settings, your Moments with their original photos, audio and video, your comments and hearts on them, the Memorials you created, the messages you sent, your My Tree, your Future Messages and those delivered to you, the shared memories you proposed, the people you blocked and your recovery contact.</p>
           <p>Write to <a href="mailto:support@myeternusapp.com">support@myeternusapp.com</a>. We may need to confirm your identity and will reply within one month (up to two more months for complex requests, in which case we will tell you).</p>
           <p>You can also lodge a complaint with a data protection supervisory authority, in particular in the EU country where you live or work or where you think the problem happened. The controller of Eternus is established in Greece, whose authority is the Hellenic Data Protection Authority (Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα), Kifisias Avenue 1-3, 115 23 Athens, Greece, <a href="https://www.dpa.gr/en">www.dpa.gr</a>. It explains how to lodge a complaint on its <a href="https://www.dpa.gr/en/individuals/complaint-to-the-hellenic-dpa">complaints page</a>: complaints are normally made through its online portal, which needs Greek Taxisnet credentials; if you can't use the portal for that reason and the alleged infringement took place in Greece, it accepts complaints in English at <a href="mailto:complaints@dpa.gr">complaints@dpa.gr</a>. To complain in the EU country where you live or work, or where the alleged infringement took place, you can find its authority in the <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">list published by the European Data Protection Board</a>.</p>
         </section>
 
         <section class="legal-section" id="children">
           <div class="legal-section-head">
-            <span class="legal-num">13</span>
+            <span class="legal-num">14</span>
             <h2 class="legal-heading">Age</h2>
             <a class="legal-anchor" href="#children" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
-          <p>Eternus is for people aged 18 or over. We do not verify age. If we learn that an account belongs to someone under 18, we may close it. On Eternus Web, when you create an account you tick a box, not ticked in advance, to confirm that you are 18 or over and accept the Terms of Use; the Android app will do the same from its next version. We do not ask for proof of age. The date of birth you can add is optional, but one that shows you are under 18 stops sign-up.</p>
+          <p>Eternus is for people aged 18 or over. We do not verify age. If we learn that an account belongs to someone under 18, we may close it. When you create an account, on Eternus Web or in the Android app, you tick a box, not ticked in advance, to confirm that you are 18 or over and accept the Terms of Use. We do not ask for proof of age. The date of birth you can add is optional, but one that shows you are under 18 stops sign-up.</p>
         </section>
 
         <section class="legal-section" id="ask-eternus">
           <div class="legal-section-head">
-            <span class="legal-num">14</span>
+            <span class="legal-num">15</span>
             <h2 class="legal-heading">Ask Eternus</h2>
             <a class="legal-anchor" href="#ask-eternus" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
@@ -1449,7 +1475,7 @@
 
         <section class="legal-section" id="cookies">
           <div class="legal-section-head">
-            <span class="legal-num">15</span>
+            <span class="legal-num">16</span>
             <h2 class="legal-heading">Website</h2>
             <a class="legal-anchor" href="#cookies" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
@@ -1458,7 +1484,7 @@
 
         <section class="legal-section" id="changes">
           <div class="legal-section-head">
-            <span class="legal-num">16</span>
+            <span class="legal-num">17</span>
             <h2 class="legal-heading">Changes to this policy</h2>
             <a class="legal-anchor" href="#changes" aria-label="Copy link to this section"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-link" d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path class="i-link" d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/><polyline class="i-check" points="5 12.5 10 17 19 7"/></svg></a>
           </div>
