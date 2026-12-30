@@ -10,6 +10,7 @@
   "3. What is deleted": "3. O que é eliminado",
   "4. What stays with other people": "4. O que fica com outras pessoas",
   "5. What we keep, and for how long": "5. O que guardamos e durante quanto tempo",
+  "6. Delete content and keep your account": "6. Eliminar conteúdos e manter a conta",
   "Account deletion sections": "Secções sobre a eliminação da conta",
   "In the Android app or on Eternus Web": "Na app Android ou na Eternus Web",
   "<strong>Android app:</strong> open Eternus and go to Settings → Account &amp; Security → Delete account.": "<strong>App Android:</strong> abra a Eternus e vá a Definições → Conta e segurança → Eliminar conta.",
@@ -32,5 +33,10 @@
   "What we keep, and for how long": "O que guardamos e durante quanto tempo",
   "A minimal record that the account was deleted, copies in backups until they are deleted, and server logs for 30 days. Details and periods are in the <a href=\"privacy-policy.html#retention\">Privacy Policy</a>.": "Um registo mínimo de que a conta foi eliminada, cópias nas cópias de segurança até serem apagadas e registos do servidor durante 30 dias. Os detalhes e prazos estão na <a href=\"privacy-policy.html#retention\">Política de Privacidade</a>.",
   "Deletion cannot be undone.": "A eliminação não pode ser anulada.",
+  "Delete content and keep your account": "Eliminar conteúdos e manter a conta",
+  "You don't need to delete your account to remove something you added.": "Não precisa de eliminar a conta para apagar algo que acrescentou.",
+  "<strong>Android app:</strong> you can delete your Moments, Memorials you created, your comments, Future Messages, and Messenger messages and conversations. You can also clear your Talk to Eternus conversation, remove your hearts and empty the optional details of your profile.": "<strong>App Android:</strong> pode eliminar os seus Moments, os Memorials que criou, os seus comentários, as Mensagens Futuras e as mensagens e conversas do Messenger. Também pode limpar a conversa do Talk to Eternus, retirar os seus corações e apagar os dados opcionais do perfil.",
+  "<strong>Eternus Web:</strong> you can delete your Moments and your comments, and remove your hearts.": "<strong>Eternus Web:</strong> pode eliminar os seus Moments e os seus comentários, e retirar os seus corações.",
+  "Deleting a Messenger conversation removes your copy; the other person keeps theirs. Within 24 hours of sending a message, you can delete it for both people. What you delete can't be restored in Eternus, and copies in backups remain until the backups are deleted.": "Eliminar uma conversa do Messenger apaga a sua cópia; a outra pessoa mantém a dela. Até 24 horas após o envio, pode eliminar uma mensagem para ambos. O que eliminar não pode ser recuperado na Eternus, e as cópias nas cópias de segurança mantêm-se até estas serem apagadas.",
   "Questions about deleting your account?": "Dúvidas sobre a eliminação da conta?"
 }
