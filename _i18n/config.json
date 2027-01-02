@@ -53,6 +53,11 @@
       "path": "/privacy-policy.html"
     },
     {
+      "file": "privacy-policy-2026-12-28.html",
+      "path": "/privacy-policy-2026-12-28.html",
+      "id": "privacy-next"
+    },
+    {
       "file": "archive/2026/index.html",
       "path": "/archive/2026/",
       "id": "archive-2026",
@@ -84,6 +89,19 @@
     {
       "file": "terms.html",
       "path": "/terms.html"
+    },
+    {
+      "file": "terms-2026-12-28.html",
+      "path": "/terms-2026-12-28.html",
+      "id": "terms-next"
+    },
+    {
+      "file": "report.html",
+      "path": "/report.html"
+    },
+    {
+      "file": "child-safety.html",
+      "path": "/child-safety.html"
     }
   ],
   "publish": {
@@ -95,7 +113,11 @@
       "archive/2026/index.html",
       "delete-account.html",
       "privacy-policy.html",
-      "terms.html"
+      "privacy-policy-2026-12-28.html",
+      "terms.html",
+      "terms-2026-12-28.html",
+      "report.html",
+      "child-safety.html"
     ],
     "it": [
       "index.html",
@@ -105,7 +127,11 @@
       "archive/2026/index.html",
       "delete-account.html",
       "privacy-policy.html",
-      "terms.html"
+      "privacy-policy-2026-12-28.html",
+      "terms.html",
+      "terms-2026-12-28.html",
+      "report.html",
+      "child-safety.html"
     ]
   },
   "sameAsSource": [
@@ -135,12 +161,25 @@
     "Messenger",
     "Website",
     "6. Talk to Eternus",
+    "10. Talk to Eternus",
     "Guardians",
     "Memorials",
     "António Ferreira",
     "Voice Cloning",
     "Future Messages",
     "Current Moment",
-    "Eternus Web"
+    "Eternus Web",
+    "Portugal",
+    "Malta",
+    "Liechtenstein",
+    "Canada",
+    "India",
+    "Austria",
+    "Argentina",
+    "Australia",
+    "Bulgaria",
+    "Estonia",
+    "Romania",
+    "Slovenia"
   ]
 }
