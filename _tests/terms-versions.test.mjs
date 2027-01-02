@@ -34,7 +34,21 @@ test('there is at least one page for a dated version, with a real date in its na
   for (const f of versioned) assert.match(f, /^terms-\d{4}-\d{2}-\d{2}\.html$/);
 });
 
+// A dated version is published before it enters into force. Its page must say so: never "last updated",
+// and always the date from which it can apply, which is the date in its address.
+const IN_FORCE = { '': ['In force from: ', 'in advance'], 'pt/': ['Em vigor a partir de: ', 'com antecedência'], 'it/': ['In vigore dal: ', 'in anticipo'] };
+
 for (const dir of ['', 'pt/', 'it/']) {
+  test(`${dir || 'en/'}: early publication does not change when the new version enters into force`, () => {
+    for (const f of versioned) {
+      const html = read(dir + f);
+      const date = shown(f.slice(6, 16), dir);
+      assert.ok(html.includes(`class="legal-updated">${IN_FORCE[dir][0]}${date}<`), dir + f);
+      const note = /class="legal-version">([\s\S]*?)<\/p>/.exec(html)[1];
+      assert.ok(note.includes(IN_FORCE[dir][1]) && note.includes(date), dir + f);
+    }
+  });
+
   test(`${dir || 'en/'}: each page shows the date of its own version`, () => {
     for (const f of versioned) {
       assert.ok(existsSync(join(ROOT, dir + f)), dir + f);
