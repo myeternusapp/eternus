@@ -40,3 +40,7 @@ jobs:
       # The public report page: its rules, messages and translations (no network).
       - name: Report page tests
         run: node --test _tests/report.test.mjs
+
+      # Each Terms version has its own page, with its own date.
+      - name: Terms version tests
+        run: node --test _tests/terms-versions.test.mjs
