@@ -44,3 +44,7 @@ jobs:
       # Each Terms version has its own page, with its own date.
       - name: Terms version tests
         run: node --test _tests/terms-versions.test.mjs
+
+      # What Eternus does today and what starts later are on two Privacy Policy pages.
+      - name: Privacy Policy version tests
+        run: node --test _tests/privacy-versions.test.mjs
